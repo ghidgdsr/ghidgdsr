@@ -11,6 +11,8 @@
 
 *'Cause They're The Aces in Their Souls.*
 
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=900&color=7AA2F7&center=true&vCenter=true&width=620&lines=Run+iOS+on+Android;Make+Jailbreak+Great+Again;Just+Compile+It;Otakus+Save+The+World)
+
 <br>
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
@@ -38,6 +40,20 @@
 
 ![Public Repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fghidgdsr&query=%24.public_repos&label=Public%20Repos&logo=github&style=for-the-badge&color=181717)
 ![Total Stars](https://img.shields.io/github/stars/ghidgdsr?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&logo=github&label=Total%20Stars&color=FCC624&logoColor=black)
+![Profile Views](https://komarev.com/ghpvc/?username=ghidgdsr&style=for-the-badge&color=7AA2F7&label=Profile+Views)
+
+<br>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=ghidgdsr&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" alt="GitHub Stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ghidgdsr&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
+
+<br>
+
+<img src="https://streak-stats.demolab.com?user=ghidgdsr&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+
+<br>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ghidgdsr&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" />
 
 </div>
 
@@ -58,6 +74,8 @@
 ---
 
 <div align="center">
+
+![Divider](https://capsule-render.vercel.app/api?type=waving&color=0:7AA2F7,50:BB9AF7,100:F7768E&height=90&section=footer)
 
 ### ✨ More treasures are still being discovered... ✨
 
