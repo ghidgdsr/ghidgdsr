@@ -1,26 +1,53 @@
 ![img](https://raw.githubusercontent.com/ghidgdsr/ghidgdsr/refs/heads/main/img/20260817-015725-2df72b.jpg)
 <!-- ![img](https://raw.githubusercontent.com/ghidgdsr/ghidgdsr/refs/heads/main/img/terminal.png) -->
+
+<div align="center">
+
 # Hi there 👋
 
-## Welcome to my GitHub(GayHub approx.😼)
+### Welcome to my GitHub (GayHub approx. 😼)
 
-Otakus Save The World
+**Otakus Save The World**
 
-'Cause They're The Aces in Their Souls.
+*'Cause They're The Aces in Their Souls.*
 
-## My Best Favorites 🌟
-[Linux Source Tree](https://github.com/torvalds/linux) (Linus Torvalds)  --Just Compile!
+<br>
 
-[Claude Code](https://github.com/anthropics/claude-code) (Anthropic)  --Maybe The Best Coding Agent?
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![iOS](https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=apple&logoColor=white)
+![AI](https://img.shields.io/badge/AI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Open Source](https://img.shields.io/badge/Open_Source-3DA639?style=for-the-badge&logo=opensourceinitiative&logoColor=white)
 
-[Docsify](https://github.com/docsifyjs/docsify)  --Create Your Own Docs w/ Markdown!
+</div>
 
-[DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DeepSeek)  --It's That Whale!
+---
 
-[iDroid](https://github.com/tiann/iDroid)  --Run iOS on Android!
+## 🧭 About Me
 
-[Dopamine](https://github.com/opa334/Dopamine)  --Make Jailbreak Great Again!
+- 🔧 Tinkering with operating systems, mobile devices, and everything in between
+- 🤖 Exploring AI tools and coding agents
+- 📱 Fascinated by running one platform inside another
+- 🌌 Diving into the universe of code, with aspirations
 
-[Sms Forwarder](https://github.com/pppscn/SmsForwarder)  --Free Your SIM Card!
+---
 
-...
+## 🌟 My Best Favorites
+
+| Project | Why I Love It |
+| :--- | :--- |
+| 🐧 [Linux Source Tree](https://github.com/torvalds/linux) | Linus Torvalds — Just Compile! |
+| 🤖 [Claude Code](https://github.com/anthropics/claude-code) | Anthropic — Maybe The Best Coding Agent? |
+| 📚 [Docsify](https://github.com/docsifyjs/docsify) | Create Your Own Docs w/ Markdown! |
+| 🐋 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) | DeepSeek — It's That Whale! |
+| 📱 [iDroid](https://github.com/tiann/iDroid) | Run iOS on Android! |
+| 💉 [Dopamine](https://github.com/opa334/Dopamine) | Make Jailbreak Great Again! |
+| 📩 [Sms Forwarder](https://github.com/pppscn/SmsForwarder) | Free Your SIM Card! |
+
+---
+
+<div align="center">
+
+### ✨ More treasures are still being discovered... ✨
+
+</div>
