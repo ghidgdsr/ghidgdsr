@@ -39,7 +39,7 @@
 <div align="center">
 
 ![Public Repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fghidgdsr&query=%24.public_repos&label=Public%20Repos&logo=github&style=for-the-badge&color=181717)
-![Starred Repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fghidgdsr%2Fstarred%3Fper_page%3D100&query=%24.length&label=Starred%20Repos&logo=github&style=for-the-badge&color=FCC624&logoColor=black)
+![Starred Repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fghidgdsr%2Fghidgdsr%2Fmain%2Fstats.json&query=%24.starred&label=Starred%20Repos&logo=github&style=for-the-badge&color=FCC624&logoColor=black&cacheSeconds=3600)
 
 </div>
 
