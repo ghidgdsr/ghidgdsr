@@ -39,8 +39,7 @@
 <div align="center">
 
 ![Public Repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fghidgdsr&query=%24.public_repos&label=Public%20Repos&logo=github&style=for-the-badge&color=181717)
-![Total Stars](https://img.shields.io/github/stars/ghidgdsr?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&logo=github&label=Total%20Stars&color=FCC624&logoColor=black)
-![Profile Views](https://komarev.com/ghpvc/?username=ghidgdsr&style=for-the-badge&color=7AA2F7&label=Profile+Views)
+![Starred Repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fghidgdsr%2Fstarred%3Fper_page%3D100&query=%24.length&label=Starred%20Repos&logo=github&style=for-the-badge&color=FCC624&logoColor=black)
 
 </div>
 
