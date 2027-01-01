@@ -42,19 +42,6 @@
 ![Total Stars](https://img.shields.io/github/stars/ghidgdsr?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&logo=github&label=Total%20Stars&color=FCC624&logoColor=black)
 ![Profile Views](https://komarev.com/ghpvc/?username=ghidgdsr&style=for-the-badge&color=7AA2F7&label=Profile+Views)
 
-<br>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ghidgdsr&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ghidgdsr&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
-
-<br>
-
-<img src="https://streak-stats.demolab.com?user=ghidgdsr&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-
-<br>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ghidgdsr&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" />
-
 </div>
 
 ---
