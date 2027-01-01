@@ -17,6 +17,8 @@ Otakus Save The World
 
 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DeepSeek)  --It's That Whale!
 
+[iDroid](https://github.com/tiann/iDroid)  --Run iOS on Android!
+
 [Dopamine](https://github.com/opa334/Dopamine)  --Make Jailbreak Great Again!
 
 [Sms Forwarder](https://github.com/pppscn/SmsForwarder)  --Free Your SIM Card!
